@@ -19,7 +19,9 @@ profile {
 
 > ⚠️ Library type `static` is currently not properly supported.
 
-## MSVC: `msvc`.
+## MSVC
+
+Use `msvc`.
 
 > ⚠️ If MSVC complains with `No such file or directory` on one of the standard library's headers,
     try running [`vcvars64`](https://learn.microsoft.com/en-us/cpp/build/building-on-the-command-line?view=msvc-170#developer_command_file_locations)
@@ -40,7 +42,9 @@ profile {
 }
 ```
 
-## CUDA: `nvcc` (`cuda`).
+## CUDA
+
+Use `nvcc` or `cuda`.
 
 ```lsd
 profile {
